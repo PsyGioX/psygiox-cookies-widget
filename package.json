@@ -47,7 +47,7 @@
     "serve": "npx --yes serve ."
   },
   "devDependencies": {
-    "@fontsource/nunito": "^5.3.0",
+    "@fontsource/nunito": "^5.3.1",
     "@fontsource/titan-one": "^5.0.0",
     "@resvg/resvg-js": "^2.6.0",
     "esbuild": "^0.28.2",
